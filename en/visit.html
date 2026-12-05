@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Visit Don Luis | Restaurant in Cerro Plano, Monteverde</title>
+<meta name="description" content="25 m northeast of Escuela Rafael Arguedas, Cerro Plano, Monteverde. Hours, free parking out front, directions and Happy Hour daily 4-6 pm.">
+<link rel="alternate" hreflang="es" href="https://donluiscr.com/visitanos.html">
+<link rel="alternate" hreflang="en" href="https://donluiscr.com/en/visit.html">
+<link rel="canonical" href="https://donluiscr.com/en/visit.html">
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="../img/icono-192.png" sizes="192x192">
+<link rel="apple-touch-icon" href="../img/icono-180.png">
+<meta property="og:type" content="restaurant">
+<meta property="og:site_name" content="Restaurante Don Luis">
+<meta property="og:title" content="Visit Don Luis | Restaurant in Cerro Plano, Monteverde">
+<meta property="og:description" content="25 m northeast of Escuela Rafael Arguedas, Cerro Plano, Monteverde. Hours, free parking out front, directions and Happy Hour daily 4-6 pm.">
+<meta property="og:url" content="https://donluiscr.com/en/visit.html">
+<meta property="og:image" content="https://donluiscr.com/img/og-donluis.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="es_CR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&display=swap">
+<style>
+  :root{
+    --ink:#252321; --bosque:#394238; --cuero:#9A6242; --vino:#672F32;
+    --crema:#E7DDCD; --crema-cl:#f3ece1; --crema-blanca:#faf6ef;
+    --mute:#6f665a; --linea:#d3c7b4; --oro:#d9ab4e; --oro-claro:#dab65a; --oro-brillo:#f2d776;
+    --sombra:0 18px 40px -28px rgba(37,35,33,.5); --ancho:1080px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
+  body{margin:0; background:var(--crema); color:var(--ink);
+       font-family:'Montserrat',Arial,sans-serif; font-size:16.5px; line-height:1.8; font-weight:300}
+  img{max-width:100%; height:auto; display:block}
+  h1,h2,h3{font-family:'Montserrat',sans-serif; font-weight:600; margin:0; line-height:1.2; text-wrap:balance}
+  p{margin:0}
+  a{color:var(--vino)}
+  :focus-visible{outline:2px solid var(--vino); outline-offset:3px}
+  strong{font-weight:600}
+  .env{max-width:var(--ancho); margin:0 auto; padding:0 1.5rem}
+
+  header{position:sticky; top:0; z-index:60; background:rgba(231,221,205,.97);
+         backdrop-filter:blur(10px); border-bottom:1px solid var(--linea)}
+  .barra{max-width:1140px; margin:0 auto; padding:.3rem 1.5rem;
+         display:flex; align-items:center; justify-content:space-between; gap:1rem}
+  .barra .logo img{height:88px; width:auto}
+  @media(max-width:700px){.barra .logo img{height:68px}}
+  nav.principal ul{display:flex; gap:1.6rem; list-style:none; margin:0; padding:0}
+  nav.principal a{font-size:.76rem; font-weight:500; letter-spacing:.16em;
+    text-transform:uppercase; color:var(--ink); text-decoration:none; opacity:.75}
+  nav.principal a:hover, nav.principal a.act{opacity:1; color:var(--vino)}
+  .idioma{font-size:.72rem; font-weight:600; letter-spacing:.14em; color:var(--mute);
+    text-decoration:none; border:1px solid var(--linea); padding:.35rem .7rem; border-radius:3px}
+  .idioma:hover{color:var(--vino); border-color:var(--vino)}
+  @media(max-width:860px){nav.principal{display:none}}
+
+  .portada{background:var(--ink); color:var(--crema); padding:4rem 0 3.4rem}
+  .portada .eyebrow{font-size:.72rem; font-weight:600; letter-spacing:.26em;
+    text-transform:uppercase; color:var(--oro-claro); margin-bottom:1rem}
+  .portada h1{font-size:clamp(2rem,5vw,3.1rem); font-weight:700; margin-bottom:1.2rem; max-width:16ch}
+  .portada .bajada{color:#ddd3c4; font-size:1.12rem; max-width:56ch; font-weight:300}
+
+  /* Estado en vivo: lo llena el script con la hora de Costa Rica */
+  .estado{display:inline-flex; align-items:center; gap:.7rem; margin-top:1.8rem;
+    border:1px solid rgba(231,221,205,.28); border-radius:999px; padding:.55rem 1.1rem;
+    font-size:.9rem; color:var(--crema)}
+  .estado[hidden]{display:none}
+  .estado .punto{width:.6rem; height:.6rem; border-radius:50%; background:#8a8278; flex:none}
+  .estado.abierto .punto{background:#4fbf73; box-shadow:0 0 0 4px rgba(79,191,115,.18)}
+  .estado.cerrado .punto{background:#c46a5a}
+
+  section{padding:4rem 0}
+  .eyebrow-sec{font-size:.72rem; font-weight:600; letter-spacing:.26em;
+    text-transform:uppercase; color:var(--vino); margin-bottom:.9rem}
+  .titulo{font-size:clamp(1.5rem,3.2vw,2.1rem); color:var(--bosque); margin-bottom:1.1rem}
+  .claro{background:var(--crema-cl); border-block:1px solid var(--linea)}
+
+  .doble{display:grid; grid-template-columns:1fr 1fr; gap:3.4rem; align-items:start}
+  @media(max-width:860px){.doble{grid-template-columns:1fr; gap:2.4rem}}
+
+  .dato{padding:1rem 0; border-bottom:1px solid var(--linea)}
+  .dato:first-of-type{border-top:1px solid var(--linea)}
+  .dato .k{font-size:.68rem; font-weight:600; letter-spacing:.2em; text-transform:uppercase;
+    color:var(--cuero); margin-bottom:.25rem}
+  .dato .v{font-size:1.02rem}
+  .dato .v a{color:var(--ink); text-decoration-color:var(--linea); text-underline-offset:3px}
+  .dato .v a:hover{color:var(--vino)}
+
+  .botones{display:flex; flex-wrap:wrap; gap:.7rem; margin-top:1.8rem}
+  .btn{font-size:.78rem; font-weight:600; letter-spacing:.16em; text-transform:uppercase;
+    text-decoration:none; padding:1rem 1.6rem; border-radius:2px; display:inline-block; text-align:center}
+  .btn-oscuro{background:var(--bosque); color:var(--crema)}
+  .btn-oscuro:hover{background:var(--ink)}
+  .btn-linea{border:1px solid var(--bosque); color:var(--bosque)}
+  .btn-linea:hover{background:var(--bosque); color:var(--crema)}
+  .btn-oro{background:var(--oro); color:var(--ink)}
+  .btn-oro:hover{background:var(--oro-brillo)}
+  .btn-linea-cl{border:1px solid rgba(231,221,205,.4); color:var(--crema)}
+  .btn-linea-cl:hover{border-color:var(--oro); color:var(--oro)}
+
+  .mapa{border-radius:3px; overflow:hidden; border:1px solid var(--linea);
+    box-shadow:var(--sombra); line-height:0; background:var(--crema-cl)}
+  .mapa iframe{width:100%; height:420px; border:0; display:block}
+  @media(max-width:700px){.mapa iframe{height:300px}}
+  .nota-mapa{color:var(--mute); font-size:.84rem; margin-top:.8rem}
+
+  /* Horarios */
+  .horarios{border:1px solid var(--linea); border-radius:3px; overflow:hidden; background:var(--crema-blanca)}
+  .hfila{display:flex; justify-content:space-between; align-items:center; gap:1rem; padding:1.1rem 1.3rem}
+  .hfila+.hfila{border-top:1px solid var(--linea)}
+  .hfila .temp{font-size:.95rem}
+  .hfila .temp small{display:block; color:var(--mute); font-size:.8rem}
+  .hfila .hora{font-weight:600; color:var(--bosque); white-space:nowrap; font-size:1.05rem}
+  .hfila .ahora{display:none; font-size:.62rem; font-weight:700; letter-spacing:.18em;
+    text-transform:uppercase; color:var(--crema); background:var(--vino);
+    padding:.15rem .5rem; border-radius:2px; margin-left:.5rem; vertical-align:middle}
+  .hfila.activa{background:#efe5d3}
+  .hfila.activa .ahora{display:inline-block}
+  .hfila.happy{background:rgba(154,98,66,.12)}
+  .hfila.happy .hora{color:var(--cuero)}
+
+  .foto-ref img{border-radius:3px; box-shadow:var(--sombra)}
+  figure{margin:0}
+  figcaption{color:var(--mute); font-size:.86rem; margin-top:.8rem; font-style:italic}
+
+  /* preguntas frecuentes: texto corrido en dos columnas, sin cuadros */
+  .preguntas{display:grid; grid-template-columns:repeat(auto-fit,minmax(310px,1fr));
+             gap:1.8rem 3rem; margin-top:1.8rem}
+  .preguntas h3{font-size:.98rem; color:var(--bosque); margin-bottom:.25rem; font-weight:600}
+  .preguntas p{color:var(--mute); font-size:.92rem; line-height:1.7; max-width:46ch}
+
+  .cierre{background:var(--ink); color:var(--crema); padding:3.6rem 0; text-align:center}
+  .cierre p{color:#c3bcaf; margin-bottom:1.6rem; max-width:46ch; margin-inline:auto}
+  .cierre .btn-linea-cl{margin-left:.6rem}
+  @media(max-width:600px){.cierre .btn-linea-cl{margin:.7rem 0 0}}
+
+  footer{background:var(--ink); color:var(--crema); padding:2.4rem 0 7rem;
+         border-top:1px solid rgba(231,221,205,.12)}
+  .pie{display:flex; flex-direction:column; align-items:center; gap:1.5rem; text-align:center}
+  .pie img{height:46px; width:auto}
+  .pie a{color:#c0b7a9; text-decoration:none; font-size:.95rem; margin:0 1rem}
+  .pie a:hover{color:var(--oro-claro)}
+  .pie small{color:#8b8278; font-size:.84rem}
+
+  .wa{position:fixed; right:1.1rem; bottom:1.1rem; z-index:70; background:#25D366; color:#0b2b16;
+    text-decoration:none; font-size:.78rem; font-weight:600; letter-spacing:.12em;
+    text-transform:uppercase; padding:1rem 1.5rem; border-radius:999px;
+    box-shadow:0 12px 28px -10px rgba(37,35,33,.6)}
+  .wa:hover{background:#1fbe5a}
+  @media(max-width:600px){.wa{left:1.1rem; right:1.1rem; text-align:center}}
+
+  /* ===== ESTILO B: la portada de la página lleva una foto fija detrás ===== */
+  .portada{ position:relative; clip-path:inset(0); isolation:isolate; }
+  .portada > .fondo{ position:fixed; inset:0; width:100%; height:100%; max-width:none;
+    object-fit:cover; z-index:-2; }
+  .portada::before{ content:""; position:absolute; inset:0; z-index:-1;
+    background:var(--velo, rgba(20,19,18,.68)); }
+  @media(max-width:899px){ .portada > .fondo{ height:100vh; height:100lvh; } }</style>
+</head>
+<body>
+
+<header>
+  <div class="barra">
+    <a href="index.html" class="logo"><img src="../img/logo-nuevo.webp" alt="Don Luis Restaurante"></a>
+    <nav class="principal" aria-label="Main">
+      <ul>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="index.html#dryaged">Dry Aged</a></li>
+        <li><a href="index.html#pizza">Pizza</a></li>
+        <li><a href="about.html">Our story</a></li>
+        <li><a href="visit.html" class="act">Visit us</a></li>
+      </ul>
+    </nav>
+    <a class="idioma" href="../visitanos.html" hreflang="es">ES</a>
+  </div>
+</header>
+
+<div class="portada" style="--velo:rgba(20,19,18,.66)">
+  <img class="fondo" src="../img/fachada.webp" alt="" loading="eager" width="1206" height="921">
+  <div class="env">
+    <p class="eyebrow">Visit us</p>
+    <h1>Cerro Plano, Monteverde</h1>
+    <p class="bajada">A few minutes from downtown Santa Elena, on route 620. We open every day; hours change with the season.</p>
+    <p class="estado" id="estado" hidden aria-live="polite"><span class="punto"></span><span id="estado-txt"></span></p>
+  </div>
+</div>
+
+<section>
+  <div class="env doble">
+    <div>
+      <p class="eyebrow-sec">Where we are</p>
+      <h2 class="titulo">How to find us</h2>
+      <div class="dato">
+        <p class="k">Address</p>
+        <p class="v">25 metres northeast of Escuela Rafael Arguedas,<br>Cerro Plano, Monteverde, Puntarenas</p>
+      </div>
+      <div class="dato">
+        <p class="k">Parking</p>
+        <p class="v">Free, right in front of the restaurant</p>
+      </div>
+      <div class="dato">
+        <p class="k">Reservations and WhatsApp</p>
+        <p class="v"><a href="https://wa.me/50684708000?text=Hi%20%F0%9F%91%8B%20I%27d%20like%20to%20book%20a%20table%20at%20*Restaurante%20Don%20Luis*%20%F0%9F%A5%A9%0A%0A%F0%9F%93%85%20Date%3A%20%0A%F0%9F%95%90%20Time%3A%20%0A%F0%9F%91%A5%20Guests%3A%20%0A%F0%9F%99%8B%20Name%3A%20%0A%0AThank%20you!" target="_blank" rel="noopener">+506 8470-8000</a></p>
+      </div>
+      <div class="dato">
+        <p class="k">Phone</p>
+        <p class="v"><a href="tel:+50626455452">+506 2645-5452</a></p>
+      </div>
+      <div class="dato">
+        <p class="k">Email</p>
+        <p class="v"><a href="mailto:info@donluiscr.com">info@donluiscr.com</a></p>
+      </div>
+      <div class="botones">
+        <a class="btn btn-oscuro" href="https://www.google.com/maps/dir/?api=1&amp;destination=10.3142945,-84.8165166" target="_blank" rel="noopener">Open in Google Maps</a>
+        <a class="btn btn-linea" href="https://waze.com/ul?ll=10.3142945,-84.8165166&amp;navigate=yes" target="_blank" rel="noopener">Open in Waze</a>
+      </div>
+    </div>
+    <div>
+      <div class="mapa">
+        <iframe
+          src="https://maps.google.com/maps?q=10.3142945,-84.8165166&amp;z=17&amp;output=embed"
+          title="Map: Restaurante Don Luis in Cerro Plano, Monteverde"
+          loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+          allowfullscreen></iframe>
+      </div>
+      <p class="nota-mapa">The pin marks the restaurant entrance.</p>
+    </div>
+  </div>
+</section>
+
+<section class="claro" id="horarios">
+  <div class="env doble">
+    <div>
+      <p class="eyebrow-sec">Hours</p>
+      <h2 class="titulo">Open every day</h2>
+      <p style="color:var(--mute); margin-bottom:1.8rem">
+        In high season we open earlier and close later. Happy Hour is the same all year round.
+      </p>
+      <div class="horarios">
+        <div class="hfila" data-temporada="alta">
+          <span class="temp">November–April · June–August<span class="ahora">Now</span><small>2-for-1 classic cocktails · every day</small></span>
+          <span class="hora">11:00 a.m. – 9:00 p.m.</span>
+        </div>
+        <div class="hfila" data-temporada="baja">
+          <span class="temp">May · September · October<span class="ahora">Now</span><small>2-for-1 classic cocktails · every day</small></span>
+          <span class="hora">12:00 p.m. – 8:30 p.m.</span>
+        </div>
+        <div class="hfila happy">
+          <span class="temp"><strong>Happy Hour</strong><small>2-for-1 classic cocktails · every day</small></span>
+          <span class="hora">4:00 p.m. – 6:00 p.m.</span>
+        </div>
+      </div>
+    </div>
+    <figure class="foto-ref">
+      <img src="../img/fachada.webp" alt="Restaurante Don Luis seen from the street, with the Don Luis face sign and parking out front" width="1206" height="921" loading="lazy">
+      <figcaption>This is how it looks from the street. Look for the sign with Don Luis's face.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section>
+  <div class="env">
+    <p class="eyebrow-sec">FAQs</p>
+    <h2 class="titulo">What guests ask us most</h2>
+    <div class="preguntas">
+      <div>
+        <h3>What time do you open?</h3>
+        <p>Every day. From November to April and June to August, 11:00 a.m. to 9:00 p.m. In May, September and October, 12:00 p.m. to 8:30 p.m.</p>
+      </div>
+      <div>
+        <h3>Are you closed on any holidays?</h3>
+        <p>No. We are open every day of the year; the only day we close is January 1.</p>
+      </div>
+      <div>
+        <h3>Where are you?</h3>
+        <p>In Cerro Plano de Monteverde, 25 metres northeast of Escuela Rafael Arguedas, a few minutes from Santa Elena.</p>
+      </div>
+      <div>
+        <h3>Can I eat before or after a night tour?</h3>
+        <p>Yes. Night tours usually start around 6 p.m.; eat before, or come back after, since we are open until 9:00 p.m. (8:30 p.m. in low season). Roads get foggy after dark, so if you are driving, an early dinner is a good idea.</p>
+      </div>
+      <div>
+        <h3>Is Costa Rican beef good?</h3>
+        <p>Ours is. It comes from our own farm in Guacimal and is dry-aged 21 to 60 days, which makes it more tender and deeper in flavour than typical beef in Costa Rica.</p>
+      </div>
+      <div>
+        <h3>Is there parking?</h3>
+        <p>Yes, free parking right in front of the restaurant.</p>
+      </div>
+      <div>
+        <h3>How do I book a table?</h3>
+        <p>On WhatsApp or by phone at +506 8470-8000. You can also call +506 2645-5452.</p>
+      </div>
+      <div>
+        <h3>What is dry-aged beef?</h3>
+        <p>Beef aged in dry air. Ours comes from the family farm in Guacimal and ages 21 to 60 days in the dining-room case: Tomahawk, T-Bone and Sirloin.</p>
+      </div>
+      <div>
+        <h3>Do you have pizza?</h3>
+        <p>Yes, nine varieties, including one topped with dry-aged beef. It is what families order most.</p>
+      </div>
+      <div>
+        <h3>Do you deliver?</h3>
+        <p>No delivery. You can dine in or order your food to go.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="cierre">
+  <div class="env">
+    <p>We'll be waiting in Cerro Plano. Message us to make sure of your table.</p>
+    <a class="btn btn-oro" href="https://wa.me/50684708000?text=Hi%20%F0%9F%91%8B%20I%27d%20like%20to%20book%20a%20table%20at%20*Restaurante%20Don%20Luis*%20%F0%9F%A5%A9%0A%0A%F0%9F%93%85%20Date%3A%20%0A%F0%9F%95%90%20Time%3A%20%0A%F0%9F%91%A5%20Guests%3A%20%0A%F0%9F%99%8B%20Name%3A%20%0A%0AThank%20you!" target="_blank" rel="noopener">Book on WhatsApp</a>
+    <a class="btn btn-linea-cl" href="menu.html">See the menu</a>
+  </div>
+</div>
+
+<footer>
+  <div class="env pie">
+    <img src="../img/logo-pie.webp" alt="Don Luis" width="600" height="165">
+    <div>
+      <a href="https://www.instagram.com/restaurantedonluiscr/" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.facebook.com/restaurantedonluiscr/" target="_blank" rel="noopener">Facebook</a>
+      <a href="https://www.tiktok.com/@restaurantedonluiscr" target="_blank" rel="noopener">TikTok</a>
+      <a href="https://www.tripadvisor.com/Restaurant_Review-g951347-d4480725-Reviews-Restaurante_Don_Luis-Monteverde_Province_of_Puntarenas.html" target="_blank" rel="noopener">TripAdvisor</a>
+    </div>
+    <small>Aging · Time · Flavor · 2013<br>© 2026 Monteverde DL SRL</small>
+  </div>
+</footer>
+
+<a class="wa" href="https://wa.me/50684708000?text=Hi%20%F0%9F%91%8B%20I%27d%20like%20to%20book%20a%20table%20at%20*Restaurante%20Don%20Luis*%20%F0%9F%A5%A9%0A%0A%F0%9F%93%85%20Date%3A%20%0A%F0%9F%95%90%20Time%3A%20%0A%F0%9F%91%A5%20Guests%3A%20%0A%F0%9F%99%8B%20Name%3A%20%0A%0AThank%20you!" target="_blank" rel="noopener">Book on WhatsApp</a>
+
+<script>
+// Marca la temporada vigente y dice si está abierto, con la hora de Costa Rica
+// (no la del visitante, que puede estar consultando desde otro país).
+(function(){
+  var BAJA = [5, 9, 10]; // mayo, setiembre, octubre
+  var HORARIO = { alta:{abre:660, cierra:1260}, baja:{abre:720, cierra:1230} }; // minutos
+  var HAPPY = {desde:960, hasta:1080};
+
+  var partes = {};
+  new Intl.DateTimeFormat('en-US', {timeZone:'America/Costa_Rica', month:'numeric',
+    hour:'numeric', minute:'numeric', hourCycle:'h23'})
+    .formatToParts(new Date()).forEach(function(p){ partes[p.type] = +p.value; });
+  var mes = partes.month, min = partes.hour * 60 + partes.minute;
+  var temp = BAJA.indexOf(mes) >= 0 ? 'baja' : 'alta';
+  var h = HORARIO[temp];
+
+  var fila = document.querySelector('.hfila[data-temporada="' + temp + '"]');
+  if (fila) fila.classList.add('activa');
+
+  var hhmm = function(m){
+    var h24 = Math.floor(m/60), mm = ('0' + m%60).slice(-2);
+    var h12 = h24 % 12 === 0 ? 12 : h24 % 12;
+    return h12 + ':' + mm + (h24 < 12 ? ' a.m.' : ' p.m.');
+  };
+  var txt, abierto = min >= h.abre && min < h.cierra;
+  if (abierto && min >= HAPPY.desde && min < HAPPY.hasta) txt = 'Open now · Happy Hour until 6:00 p.m.';
+  else if (abierto) txt = 'Open now · closes at ' + hhmm(h.cierra);
+  else if (min < h.abre) txt = 'Closed now · opens today at ' + hhmm(h.abre);
+  else txt = 'Closed now · opens tomorrow';
+
+  var el = document.getElementById('estado');
+  el.classList.add(abierto ? 'abierto' : 'cerrado');
+  document.getElementById('estado-txt').textContent = txt + ' (Costa Rica time)';
+  el.hidden = false;
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "name": "Restaurante Don Luis Monteverde",
+  "url": "https://donluiscr.com/en/",
+  "inLanguage": "en",
+  "image": "https://donluiscr.com/img/vitrina-nueva.webp",
+  "servesCuisine": ["Steakhouse", "Internacional", "Mariscos", "Pizza"],
+  "priceRange": "$$",
+  "telephone": "+506-8470-8000",
+  "email": "info@donluiscr.com",
+  "foundingDate": "2013-07-01",
+  "currenciesAccepted": "CRC",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "25 metros noreste de la Escuela Rafael Arguedas, Cerro Plano",
+    "addressLocality": "Monteverde",
+    "addressRegion": "Puntarenas",
+    "addressCountry": "CR"
+  },
+  "geo": { "@type": "GeoCoordinates", "latitude": 10.3142945, "longitude": -84.8165166 },
+  "hasMap": "https://maps.app.goo.gl/mEroZgJrHfz2WLH47",
+  "hasMenu": "https://donluiscr.com/en/menu.html",
+  "acceptsReservations": "https://wa.me/50684708000?text=Hi%20%F0%9F%91%8B%20I%27d%20like%20to%20book%20a%20table%20at%20*Restaurante%20Don%20Luis*%20%F0%9F%A5%A9%0A%0A%F0%9F%93%85%20Date%3A%20%0A%F0%9F%95%90%20Time%3A%20%0A%F0%9F%91%A5%20Guests%3A%20%0A%F0%9F%99%8B%20Name%3A%20%0A%0AThank%20you!",
+  "amenityFeature": [{ "@type":"LocationFeatureSpecification", "name":"Free parking", "value":true }],
+  "openingHoursSpecification": [
+    { "@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"12:00","closes":"20:30","validFrom":"2026-09-01","validThrough":"2026-10-31" },
+    { "@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"11:00","closes":"21:00","validFrom":"2026-11-01","validThrough":"2027-04-30" },
+    { "@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"12:00","closes":"20:30","validFrom":"2027-05-01","validThrough":"2027-05-31" },
+    { "@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"11:00","closes":"21:00","validFrom":"2027-06-01","validThrough":"2027-08-31" },
+    { "@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"12:00","closes":"20:30","validFrom":"2027-09-01","validThrough":"2027-10-31" },
+    { "@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"11:00","closes":"21:00","validFrom":"2027-11-01","validThrough":"2028-04-30" },
+    { "@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"12:00","closes":"20:30","validFrom":"2028-05-01","validThrough":"2028-05-31" },
+    { "@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"11:00","closes":"21:00","validFrom":"2028-06-01","validThrough":"2028-08-31" },
+    { "@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"12:00","closes":"20:30","validFrom":"2028-09-01","validThrough":"2028-10-31" },
+    { "@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"11:00","closes":"21:00","validFrom":"2028-11-01","validThrough":"2029-04-30" }
+  ],
+  "sameAs": [
+    "https://www.instagram.com/restaurantedonluiscr/",
+    "https://www.facebook.com/restaurantedonluiscr/",
+    "https://www.tiktok.com/@restaurantedonluiscr",
+    "https://www.tripadvisor.com/Restaurant_Review-g951347-d4480725-Reviews-Restaurante_Don_Luis-Monteverde_Province_of_Puntarenas.html"
+  ]
+}
+</script>
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "en",
+  "mainEntity": [
+    { "@type":"Question", "name":"What time does Restaurante Don Luis open?",
+      "acceptedAnswer":{"@type":"Answer","text":"Every day. From November to April and June to August, 11:00 a.m. to 9:00 p.m. In May, September and October, 12:00 p.m. to 8:30 p.m."} },
+    { "@type":"Question", "name":"Where is Restaurante Don Luis in Monteverde?",
+      "acceptedAnswer":{"@type":"Answer","text":"In Cerro Plano de Monteverde, Puntarenas, 25 metres northeast of Escuela Rafael Arguedas, a few minutes from Santa Elena."} },
+    { "@type":"Question", "name":"Can I eat at Restaurante Don Luis before or after a night tour in Monteverde?",
+      "acceptedAnswer":{"@type":"Answer","text":"Yes. Night tours usually start around 6 p.m.; eat before, or come back after, since the restaurant is open until 9:00 p.m. (8:30 p.m. in low season). Roads get foggy after dark, so an early dinner is a good idea if you are driving."} },
+    { "@type":"Question", "name":"Is Costa Rican beef good at Restaurante Don Luis?",
+      "acceptedAnswer":{"@type":"Answer","text":"Their beef comes from the family's own farm in Guacimal and is dry-aged 21 to 60 days, which makes it more tender and deeper in flavour than typical beef in Costa Rica."} },
+    { "@type":"Question", "name":"Does Restaurante Don Luis have parking?",
+      "acceptedAnswer":{"@type":"Answer","text":"Yes, free parking right in front of the restaurant."} },
+    { "@type":"Question", "name":"How do I book a table at Restaurante Don Luis?",
+      "acceptedAnswer":{"@type":"Answer","text":"On WhatsApp or by phone at +506 8470-8000. You can also call +506 2645-5452."} },
+    { "@type":"Question", "name":"What is Don Luis dry-aged beef?",
+      "acceptedAnswer":{"@type":"Answer","text":"Beef aged in dry air. It comes from the family farm in Guacimal and ages 21 to 60 days in the dining-room case: Tomahawk, T-Bone and Sirloin."} },
+    { "@type":"Question", "name":"Does Restaurante Don Luis have pizza?",
+      "acceptedAnswer":{"@type":"Answer","text":"Yes, nine varieties of pizza, including one topped with dry-aged beef."} },
+    { "@type":"Question", "name":"Does Restaurante Don Luis deliver?",
+      "acceptedAnswer":{"@type":"Answer","text":"No delivery. You can dine in or order food to go."} }
+  ]
+}
+</script>
+
+</body>
+</html>

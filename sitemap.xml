@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://donluiscr.com/</loc>
+    <lastmod>2026-09-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://donluiscr.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://donluiscr.com/en/"/>
+  </url>
+  <url>
+    <loc>https://donluiscr.com/menu.html</loc>
+    <lastmod>2026-09-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://donluiscr.com/menu.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://donluiscr.com/en/menu.html"/>
+  </url>
+  <url>
+    <loc>https://donluiscr.com/nosotros.html</loc>
+    <lastmod>2026-09-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://donluiscr.com/nosotros.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://donluiscr.com/en/about.html"/>
+  </url>
+  <url>
+    <loc>https://donluiscr.com/visitanos.html</loc>
+    <lastmod>2026-09-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://donluiscr.com/visitanos.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://donluiscr.com/en/visit.html"/>
+  </url>
+  <url>
+    <loc>https://donluiscr.com/en/</loc>
+    <lastmod>2026-09-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://donluiscr.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://donluiscr.com/en/"/>
+  </url>
+  <url>
+    <loc>https://donluiscr.com/en/menu.html</loc>
+    <lastmod>2026-09-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://donluiscr.com/menu.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://donluiscr.com/en/menu.html"/>
+  </url>
+  <url>
+    <loc>https://donluiscr.com/en/about.html</loc>
+    <lastmod>2026-09-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://donluiscr.com/nosotros.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://donluiscr.com/en/about.html"/>
+  </url>
+  <url>
+    <loc>https://donluiscr.com/en/visit.html</loc>
+    <lastmod>2026-09-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://donluiscr.com/visitanos.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://donluiscr.com/en/visit.html"/>
+  </url>
+  <url>
+    <loc>https://donluiscr.com/en/press.html</loc>
+    <lastmod>2026-09-27</lastmod>
+  </url>
+</urlset>
