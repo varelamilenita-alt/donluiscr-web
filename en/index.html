@@ -284,7 +284,9 @@
   .con-fondo .galeria figcaption{ color:#f3ece1; text-shadow:0 1px 8px rgba(0,0,0,.6); }
   /* el tomahawk de la portada también queda fijo en pantalla ancha */
   @media(min-width:900px){
-    .hero{ height:min(76vh,640px); clip-path:inset(0); }
+    /* la portada crece si el texto no cabe (pantallas bajas): nunca corta los botones */
+    .hero{ height:auto; min-height:min(76vh,640px); clip-path:inset(0); }
+    .hero-capa{ position:relative; min-height:min(76vh,640px); padding:4.5rem 0; }
     .hero .hero-img{ position:fixed; inset:0; height:100%; }
   }
   /* en celular también queda fija, como en computadora. La foto llena la pantalla y no la
