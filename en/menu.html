@@ -155,7 +155,20 @@
     object-fit:cover; z-index:-2; }
   .portada::before{ content:""; position:absolute; inset:0; z-index:-1;
     background:var(--velo, rgba(20,19,18,.68)); }
-  @media(max-width:899px){ .portada > .fondo{ height:100vh; height:100lvh; } }</style>
+  @media(max-width:899px){ .portada > .fondo{ height:100vh; height:100lvh; } }
+  /* Carta 2027: subtítulos, receta de Don Luis, Happy Hour y barra */
+  .subcat{font-size:.78rem; font-weight:600; letter-spacing:.18em; text-transform:uppercase;
+    color:var(--cuero); margin:2rem 0 .3rem}
+  .receta{background:var(--crema-cl); border:1px solid var(--linea); border-left:3px solid var(--oro);
+    padding:1rem 1.2rem; margin:1.2rem 0 .6rem; color:var(--mute); font-size:.92rem}
+  .receta strong{display:block; color:var(--vino); font-size:.74rem; letter-spacing:.16em;
+    text-transform:uppercase; margin-bottom:.3rem}
+  .cat.happy{background:var(--crema-cl)}
+  .hh-oferta{font-size:1rem; color:var(--mute); margin:1rem 0 .8rem}
+  .hh-oferta strong{display:block; color:var(--vino); font-size:1.25rem; margin-bottom:.2rem}
+  .hh-lista{font-size:1.05rem; font-weight:500; line-height:1.7}
+  .barra-cols{display:grid; gap:0 3rem}
+  @media(min-width:760px){ .barra-cols{grid-template-columns:1fr 1fr} }</style>
 </head>
 <body>
 
@@ -178,7 +191,7 @@
 <div class="portada" style="--velo:rgba(20,19,18,.7)">
   <img class="fondo" src="../img/vitrina-nueva.webp" alt="" loading="eager" width="1024" height="1536">
   <div class="env">
-    <p class="eyebrow">2026 menu</p>
+    <p class="eyebrow">2027 menu</p>
     <h1>Our menu</h1>
     <p>International cooking with Costa Rican touches. Beef from our own farm in Guacimal, dry-aged 21 to 60 days. All prices include taxes.</p>
   </div>
@@ -188,14 +201,16 @@
   <div class="env">
     <ul>
       <li><a href="#dry-aged">Dry Aged</a></li>
-      <li><a href="#delicatessen">Starters</a></li>
-      <li><a href="#sopas">Soups</a></li>
+      <li><a href="#delicatessen">Delicatessen</a></li>
+      <li><a href="#entrantes">Appetizers &amp; soups</a></li>
       <li><a href="#compartir">To share</a></li>
-      <li><a href="#carne">Meats</a></li>
-      <li><a href="#mariscos">Seafood</a></li>
-      <li><a href="#pizza">Pizza &amp; pasta</a></li>
-      <li><a href="#snacks">Snacks &amp; sandwiches</a></li>
+      <li><a href="#carne">Beef</a></li>
+      <li><a href="#mariscos">Chicken &amp; seafood</a></li>
+      <li><a href="#snacks">Snacks &amp; pasta</a></li>
+      <li><a href="#pizza">Pizza &amp; sandwiches</a></li>
+      <li><a href="#happy-hour">Happy Hour</a></li>
       <li><a href="#cocteles">Drinks</a></li>
+      <li><a href="#barra">Our bar</a></li>
     </ul>
   </div>
 </div>
@@ -203,24 +218,24 @@
 <!-- DRY AGED -->
 <section class="destacada" id="dry-aged">
   <div class="env">
-    <span class="medalla">What no one else in Monteverde has</span>
+    <span class="medalla">Found nowhere else in Monteverde</span>
     <div class="cabecera-cat">
       <h2>Dry Aged</h2>
     </div>
-    <p class="sub">Dry-aged Tomahawk, T-Bone and Sirloin from our own farm in Guacimal, aged 21 to 60 days in the dining-room case. The longer it ages, the deeper and nuttier the flavour and the more tender the cut.</p>
+    <p class="sub">Premium beef from our own farm in Guacimal, dry-aged for 21 to 60 days in the dry-aging chamber in our dining room. The more days, the deeper the flavor and the more tender the meat.</p>
     <p class="nota-cat">Served with grilled vegetables and a baked potato stuffed with sour cream and bacon.</p>
 
+    <div class="plato">
+      <span class="txt"><span class="n">T-Bone<span class="g">600 g</span></span></span>
+      <span class="p">₡28,600</span>
+    </div>
     <div class="plato">
       <span class="txt"><span class="n">Tomahawk<span class="g">600 g</span></span></span>
       <span class="p">₡28,600</span>
     </div>
     <div class="plato">
-      <span class="txt"><span class="n">T-Bone Steak<span class="g">600 g</span></span></span>
-      <span class="p">₡28,600</span>
-    </div>
-    <div class="plato">
       <span class="txt"><span class="n">Sirloin<span class="g">500 g</span></span></span>
-      <span class="p">₡24,200</span>
+      <span class="p">₡28,600</span>
     </div>
   </div>
 </section>
@@ -230,173 +245,157 @@
   <div class="env">
     <div class="cabecera-cat"><h2>Delicatessen</h2></div>
 
+    <div class="receta">
+      <strong>Don Luis's recipe</strong>
+      Crispy pork rind vigorón is the dish Don Luis Varela used to make at the <em>turnos</em> (village fiestas) and town fairs. Today it returns to our table so you can share the flavor of those celebrations.
+    </div>
+
+    <div class="plato"><span class="txt"><span class="n">Crispy pork rind vigorón</span>
+      <span class="d">Don Luis Varela's recipe, with crispy chicharrón.</span></span>
+      <span class="p">₡7,500</span></div>
+    <div class="plato"><span class="txt"><span class="n">Mondongo</span>
+      <span class="d">Tripe stew in Creole tomato sauce.</span></span>
+      <span class="p">₡7,500</span></div>
+    <div class="plato"><span class="txt"><span class="n">Beef kidney bruschetta</span>
+      <span class="d">With homemade mayonnaise.</span></span>
+      <span class="p">₡7,500</span></div>
+    <div class="plato"><span class="txt"><span class="n">Bone marrow</span>
+      <span class="d">Oven-roasted, with bread and chimichurri.</span></span>
+      <span class="p">₡7,500</span></div>
     <div class="plato"><span class="txt"><span class="n">Provoleta<span class="veg">VEG</span></span>
-      <span class="d">Provolone cheese melted in the grill with olive oil and herbs.</span></span>
-      <span class="p">₡8,990</span></div>
-
-    <div class="plato"><span class="txt"><span class="n">Parmesan cheese mussels</span>
-      <span class="d">Large mussels with parmesan, garlic and lemon.</span></span>
-      <span class="p">₡7,990</span></div>
-
-    <div class="plato"><span class="txt"><span class="n">Ceviche «Back to Life»</span>
-      <span class="d">Mixed seafood in a tortilla bowl.</span></span>
-      <span class="p">₡7,990</span></div>
-
-    <div class="plato"><span class="txt"><span class="n">Beef tenderloin carpaccio</span>
-      <span class="d">Lemon, garlic, olive oil, local artisan cheese, capers, home-made bread.</span></span>
-      <span class="p">₡8,990</span></div>
-
+      <span class="d">Provolone cheese melted on the grill with olive oil and herbs.</span></span>
+      <span class="p">₡9,500</span></div>
+    <div class="plato"><span class="txt"><span class="n">Beef carpaccio</span>
+      <span class="d">Lemon, garlic, olive oil, parmesan cheese, capers and homemade bread.</span></span>
+      <span class="p">₡9,500</span></div>
     <div class="plato"><span class="txt"><span class="n">Beef tartar</span>
-      <span class="d">Red onion, parsley, lemon and olive oil dressing, garlic chips and bread.</span></span>
-      <span class="p">₡8,990</span></div>
-
-    <div class="plato"><span class="txt"><span class="n">Tuna tartare</span>
+      <span class="d">Beef, red onion and parsley with lemon dressing and olive oil, served with garlic flakes and bread.</span></span>
+      <span class="p">₡9,500</span></div>
+    <div class="plato"><span class="txt"><span class="n">Tuna tartar</span>
       <span class="d">Mango, avocado, sesame and soy dressing.</span></span>
-      <span class="p">₡8,990</span></div>
+      <span class="p">₡9,500</span></div>
   </div>
 </section>
 
-<!-- ENTRANTES -->
+<!-- APPETIZERS -->
 <section class="cat" id="entrantes">
   <div class="env">
     <div class="cabecera-cat"><h2>Appetizers</h2></div>
 
-    <div class="plato"><span class="txt"><span class="n">Grill salad<span class="veg">VEG</span></span>
-      <span class="d">Avocado, parmesan cheese, dried fruits dressing.</span></span>
-      <span class="p">₡6,990</span></div>
-
+    <div class="plato"><span class="txt"><span class="n">Grilled salad<span class="veg">VEG</span></span>
+      <span class="d">Avocado, parmesan cheese, nut dressing.</span></span>
+      <span class="p">₡7,000</span></div>
     <div class="plato"><span class="txt"><span class="n">Fresh mozzarella cheese salad<span class="veg">VEG</span></span>
-      <span class="d">Toasted bacon, mango and balsamic honey.</span></span>
-      <span class="p">₡6,990</span></div>
-
+      <span class="d">Mango and balsamic glaze.</span></span>
+      <span class="p">₡7,000</span></div>
     <div class="plato"><span class="txt"><span class="n">Garden salad<span class="veg">VEG</span></span>
-      <span class="d">Charred tomato, ciabatta croutons and passion fruit dressing.</span></span>
-      <span class="p">₡5,990</span></div>
-
-    <div class="plato"><span class="txt"><span class="n">Chimichurri bread<span class="veg">VEG</span></span>
-      <span class="extra">Add cheese +₡990</span></span>
-      <span class="p">₡3,990</span></div>
-
+      <span class="d">Roasted tomato, ciabatta croutons and passion fruit dressing.</span></span>
+      <span class="p">₡6,000</span></div>
+    <div class="plato"><span class="txt"><span class="n">Chimichurri bread<span class="veg">VEG</span></span></span>
+      <span class="p">₡3,000<small>with cheese</small></span></div>
+    <div class="plato"><span class="txt"><span class="n">Chimichurri bread<span class="veg">VEG</span></span></span>
+      <span class="p">₡2,500<small>without cheese</small></span></div>
   </div>
 </section>
 
-<!-- SOPAS -->
+<!-- SOUPS -->
 <section class="cat" id="sopas">
   <div class="env">
     <div class="cabecera-cat"><h2>Soups</h2></div>
     <div class="plato"><span class="txt"><span class="n">Patacones soup</span>
-      <span class="d">Beef rib broth with patacones (fried plantain slices).</span></span><span class="p">₡6,990</span></div>
-    <div class="plato"><span class="txt"><span class="n">Mango and plantain soup</span>
-      <span class="d">With coconut and a light Madras curry aroma.</span></span><span class="p">₡6,990</span></div>
+      <span class="d">Beef rib broth with patacones (fried plantain slices).</span></span><span class="p">₡7,000</span></div>
+    <div class="plato"><span class="txt"><span class="n">Mango and plantain soup<span class="veg">VEG</span></span>
+      <span class="d">With coconut and a light Madras curry aroma.</span></span><span class="p">₡7,000</span></div>
     <div class="plato"><span class="txt"><span class="n">Onion soup</span>
-      <span class="d">Home-made bread croutons and cheese.</span></span><span class="p">₡6,990</span></div>
+      <span class="d">Homemade bread croutons and cheese.</span></span><span class="p">₡7,000</span></div>
   </div>
 </section>
 
-<!-- PARA COMPARTIR -->
+<!-- TO SHARE -->
 <section class="cat" id="compartir">
   <div class="env">
-    <div class="cabecera-cat"><h2>Grilled to share</h2></div>
+    <div class="cabecera-cat"><h2>Grills to share</h2></div>
 
-    <div class="plato"><span class="txt"><span class="n">Farm to table<span class="veg">VEG</span></span>
-      <span class="d">Charred tomato, mushrooms and strawberries, pineapple, bell pepper, caramelised onion and seasonal vegetables.</span></span>
-      <span class="p">₡9,990<small>serves 1</small></span></div>
-    <div class="plato"><span class="txt"><span class="n">Farm to table<span class="veg">VEG</span></span></span>
-      <span class="p">₡19,990<small>serves 2</small></span></div>
+    <div class="plato"><span class="txt"><span class="n">Parrillada Don Luis</span>
+      <span class="d">Beef steak, chicken, homemade sausage, pork chop, pineapple and roasted potato.</span></span>
+      <span class="p">₡39,000<small>serves 2</small></span></div>
+    <div class="plato"><span class="txt"><span class="n">Parrillada Don Luis</span></span>
+      <span class="p">₡78,000<small>serves 4</small></span></div>
 
-    <div class="plato"><span class="txt"><span class="n">Don Luis mixed grill</span>
-      <span class="d">Beef, chicken, house chorizo, pork chop, pineapple and baked potato.</span></span>
-      <span class="p">₡38,990<small>serves 2</small></span></div>
-    <div class="plato"><span class="txt"><span class="n">Don Luis mixed grill</span></span>
-      <span class="p">₡77,990<small>serves 4</small></span></div>
-
-    <div class="plato"><span class="txt"><span class="n">Surf & turf grill</span>
-      <span class="d">Beef, chicken breast, house chorizo, pineapple, seafood sautéed in garlic and lemon, baked potato.</span></span>
-      <span class="p">₡38,990<small>serves 2</small></span></div>
-    <div class="plato"><span class="txt"><span class="n">Surf & turf grill</span></span>
-      <span class="p">₡77,990<small>serves 4</small></span></div>
-
-    <div class="plato"><span class="txt"><span class="n">Sea party</span>
-      <span class="d">Blue crab, jumbo shrimp, mixed seafood, pineapple and baked potato.</span></span>
-      <span class="p">₡43,990<small>serves 2</small></span></div>
+    <div class="plato"><span class="txt"><span class="n">Vegetarian grill<span class="veg">VEG</span></span>
+      <span class="d">Roasted tomato, mushroom and strawberry, pineapple, bell pepper, caramelized onion and seasonal vegetables.</span></span>
+      <span class="p">₡11,000<small>serves 1</small></span></div>
+    <div class="plato"><span class="txt"><span class="n">Vegetarian grill<span class="veg">VEG</span></span></span>
+      <span class="p">₡21,000<small>serves 2</small></span></div>
   </div>
 </section>
 
-<!-- CARNE DE RES -->
+<!-- BEEF -->
 <section class="cat" id="carne">
   <div class="env">
     <div class="cabecera-cat"><h2>Beef</h2></div>
-    <p class="nota-cat">Served with seasonal sides and Argentine-style chimichurri.</p>
+    <p class="nota-cat">From our farm in Guacimal. All our grilled meats come with a potato gratin topped with mozzarella cheese.</p>
 
-    <div class="plato"><span class="txt"><span class="n">Hat Trick Steak<span class="g">600 g</span></span>
-      <span class="d">Tenderloin, solomo tip and ribeye cap. Pairing included: three wines or three beers.</span></span>
-      <span class="p">₡24,990</span></div>
-    <div class="plato"><span class="txt"><span class="n">T-Bone Steak<span class="g">650 g</span></span>
-      <span class="d">Chimichurri sauce.</span></span><span class="p">₡19,990</span></div>
-    <div class="plato"><span class="txt"><span class="n">Outside skirt<span class="g">350 g</span></span><span class="d">Chimichurri sauce.</span></span><span class="p">₡17,990</span></div>
-    <div class="plato"><span class="txt"><span class="n">Sirloin Tip<span class="g">500 g</span></span>
-      <span class="d">Toasted butter with garlic and rosemary.</span></span><span class="p">₡15,990</span></div>
-    <div class="plato"><span class="txt"><span class="n">Ribeye<span class="g">400 g</span></span>
-      <span class="d">Chimichurri sauce.</span></span><span class="p">₡15,990</span></div>
-    <div class="plato"><span class="txt"><span class="n">Tenderloin<span class="g">250 g</span></span><span class="d">Red wine reduction.</span></span><span class="p">₡15,490</span></div>
-    <div class="plato"><span class="txt"><span class="n">Solomo Tip<span class="g">400 g</span></span><span class="d">Chimichurri sauce.</span></span><span class="p">₡15,490</span></div>
-    <div class="plato"><span class="txt"><span class="n">New York Steak<span class="g">400 g</span></span>
-      <span class="d">Chimichurri sauce.</span></span><span class="p">₡15,490</span></div>
+    <div class="plato"><span class="txt"><span class="n">Tenderloin</span><span class="d">With red wine reduction.</span></span><span class="p">₡16,500</span></div>
+    <div class="plato"><span class="txt"><span class="n">Sirloin tip</span><span class="d">With toasted garlic and rosemary butter.</span></span><span class="p">₡17,000</span></div>
+    <div class="plato"><span class="txt"><span class="n">Flank steak</span><span class="d">Vacío.</span></span><span class="p">₡16,000</span></div>
+    <div class="plato"><span class="txt"><span class="n">Picanha</span><span class="d">Sirloin cap · culotte.</span></span><span class="p">₡17,000</span></div>
+    <div class="plato"><span class="txt"><span class="n">Ribeye</span><span class="d">Delmónico · entrecôte.</span></span><span class="p">₡17,000</span></div>
+    <div class="plato"><span class="txt"><span class="n">New York steak</span><span class="d">Churrasco · bife de chorizo.</span></span><span class="p">₡17,000</span></div>
+    <div class="plato"><span class="txt"><span class="n">Beef tongue</span><span class="d">In red wine and mushroom sauce.</span></span><span class="p">₡15,000</span></div>
+    <div class="plato"><span class="txt"><span class="n">Beef ribs</span><span class="d">In mustard and plum sauce.</span></span><span class="p">₡13,000</span></div>
+    <div class="plato"><span class="txt"><span class="n">Beef osso buco</span><span class="d">In its own juices.</span></span><span class="p">₡13,000</span></div>
+    <div class="plato"><span class="txt"><span class="n">Dry aged meatballs</span><span class="d">In two sauces: tomato and blue cheese.</span></span><span class="p">₡13,000</span></div>
+
+    <h3 class="subcat">Extra sides</h3>
+    <p class="nota-cat">Add them to any dish.</p>
+    <div class="plato"><span class="txt"><span class="n">French fries</span></span><span class="p">₡2,000</span></div>
+    <div class="plato"><span class="txt"><span class="n">Sautéed vegetables</span></span><span class="p">₡1,000</span></div>
+    <div class="plato"><span class="txt"><span class="n">Grilled vegetables</span></span><span class="p">₡1,000</span></div>
+    <div class="plato"><span class="txt"><span class="n">Salad</span></span><span class="p">₡1,000</span></div>
+    <div class="plato"><span class="txt"><span class="n">Grilled pineapple</span></span><span class="p">₡1,000</span></div>
   </div>
 </section>
 
-<!-- CERDO -->
-<section class="cat" id="cerdo">
-  <div class="env">
-    <div class="cabecera-cat"><h2>Pork</h2></div>
-    <div class="plato"><span class="txt"><span class="n">Roasted pork ribs<span class="g">300 g</span></span>
-      <span class="d">Honey, herbs, red wine and cinnamon.</span></span><span class="p">₡12,990</span></div>
-  </div>
-</section>
-
-<!-- POLLO -->
+<!-- CHICKEN -->
 <section class="cat" id="pollo">
   <div class="env">
     <div class="cabecera-cat"><h2>Chicken</h2></div>
-    <p class="nota-cat">Served with seasonal sides.</p>
-    <div class="plato"><span class="txt"><span class="n">Curry chicken breast<span class="g">300 g</span></span><span class="d">Coconut and curry sauce.</span></span><span class="p">₡10,990</span></div>
-    <div class="plato"><span class="txt"><span class="n">Rosemary chicken breast<span class="g">300 g</span></span><span class="d">Garlic and rosemary creamy sauce.</span></span><span class="p">₡10,990</span></div>
+    <p class="nota-cat">Served with seasonal garnishes.</p>
+    <div class="plato"><span class="txt"><span class="n">Curry chicken breast<span class="g">300 g</span></span><span class="d">Coconut and curry sauce.</span></span><span class="p">₡11,500</span></div>
+    <div class="plato"><span class="txt"><span class="n">Rosemary chicken breast<span class="g">300 g</span></span><span class="d">Garlic and rosemary creamy sauce.</span></span><span class="p">₡11,500</span></div>
   </div>
 </section>
 
-<!-- MARISCOS -->
+<!-- SEAFOOD -->
 <section class="cat" id="mariscos">
   <div class="env">
     <div class="cabecera-cat"><h2>Seafood</h2></div>
-    <p class="nota-cat">Served with seasonal sides.</p>
-    <div class="plato"><span class="txt"><span class="n">Grilled lobster<span class="g">500 g</span></span><span class="d">Butter, lemon, garlic.</span></span><span class="p">₡18,990</span></div>
-    <div class="plato"><span class="txt"><span class="n">Jumbo shrimp</span><span class="d">Mango and ginger sauce with a touch of heat.</span></span><span class="p">₡14,990</span></div>
-    <div class="plato"><span class="txt"><span class="n">Salmon<span class="g">228 g</span></span><span class="d">Asian mango chimichurri.</span></span><span class="p">₡14,490</span></div>
-    <div class="plato"><span class="txt"><span class="n">Tuna<span class="g">228 g</span></span><span class="d">In creamy teriyaki sauce.</span></span><span class="p">₡14,490</span></div>
-    <div class="plato"><span class="txt"><span class="n">Mahi mahi fish<span class="g">250 g</span></span><span class="d">Choose your sauce: garlic with parmesan, or passion fruit.</span></span><span class="p">₡13,990</span></div>
-    <div class="plato"><span class="txt"><span class="n">Mixed seafood<span class="g">500 g</span></span><span class="d">Garlic, white wine and a touch of lemon.</span></span><span class="p">₡13,990</span></div>
+    <p class="nota-cat">Served with seasonal garnishes.</p>
+    <div class="plato"><span class="txt"><span class="n">Grilled lobster<span class="g">500 g</span></span><span class="d">Butter, lemon, garlic.</span></span><span class="p">₡21,000</span></div>
+    <div class="plato"><span class="txt"><span class="n">Jumbo shrimp</span><span class="d">Mango and ginger sauce with a touch of spice.</span></span><span class="p">₡16,000</span></div>
+    <div class="plato"><span class="txt"><span class="n">Mahi mahi<span class="g">250 g</span></span><span class="d">Choose your sauce: garlic and parmesan cheese, or passion fruit.</span></span><span class="p">₡15,000</span></div>
+    <div class="plato"><span class="txt"><span class="n">Salmon<span class="g">228 g</span></span><span class="d">Mango chimichurri and Asian aromas.</span></span><span class="p">₡14,500</span></div>
+    <div class="plato"><span class="txt"><span class="n">Tuna loin<span class="g">228 g</span></span><span class="d">In creamy teriyaki sauce.</span></span><span class="p">₡14,500</span></div>
   </div>
 </section>
 
-<!-- PIZZA -->
-<section class="cat" id="pizza">
+<!-- SNACKS AND VEGETARIAN -->
+<section class="cat" id="snacks">
   <div class="env">
-    <div class="cabecera-cat"><h2>Pizza</h2></div>
-    <p class="nota-cat">Upsize any pizza for just ₡1,000 more.</p>
-
-    <div class="plato"><span class="txt"><span class="n">Dry Aged</span>
-      <span class="d">Slices of Tomahawk, Sirloin and T-Bone with chimichurri sauce.</span></span><span class="p">₡14,990</span></div>
-    <div class="plato"><span class="txt"><span class="n">Blue cheese<span class="veg">VEG</span></span><span class="d">Olives, fresh mushrooms, spinach, basil.</span></span><span class="p">₡12,990</span></div>
-    <div class="plato"><span class="txt"><span class="n">Don Luis</span>
-      <span class="d">Sausage, bacon, olives, fresh mushrooms.</span></span><span class="p">₡10,990</span></div>
-    <div class="plato"><span class="txt"><span class="n">Monteverde</span>
-      <span class="d">Bacon, salami, ham, pepperoni.</span></span><span class="p">₡10,990</span></div>
-    <div class="plato"><span class="txt"><span class="n">Supreme</span><span class="d">Ham, mushrooms, onion, bell pepper, ground beef.</span></span><span class="p">₡10,990</span></div>
-    <div class="plato"><span class="txt"><span class="n">Chicken</span><span class="d">Mixed olives, capers, basil, onion, sweet pepper.</span></span><span class="p">₡10,990</span></div>
-    <div class="plato"><span class="txt"><span class="n">Pepperoni</span>
-      <span class="d">Cheese and pepperoni.</span></span><span class="p">₡9,990</span></div>
-    <div class="plato"><span class="txt"><span class="n">Margherita<span class="veg">VEG</span></span><span class="d">Basil, spinach, fresh tomatoes.</span></span><span class="p">₡9,990</span></div>
-    <div class="plato"><span class="txt"><span class="n">Ham and cheese</span></span><span class="p">₡9,990</span></div>
+    <div class="cabecera-cat"><h2>Snacks and vegetarian</h2></div>
+    <div class="plato"><span class="txt"><span class="n">Don Luis burger<span class="g">250 g</span></span>
+      <span class="d">250 g patty, cheese, avocado, bacon, ham, fried egg, pickle jam and spiced mayonnaise.</span></span>
+      <span class="p">₡15,000</span></div>
+    <div class="plato"><span class="txt"><span class="n">Supreme beef burger<span class="g">250 g</span></span>
+      <span class="d">250 g patty, bacon, ham, chimichurri potatoes. Sauce of your choice: cheddar or blue cheese.</span></span>
+      <span class="p">₡13,000</span></div>
+    <div class="plato"><span class="txt"><span class="n">Vegetarian burger<span class="veg">VEG</span></span>
+      <span class="d">Mushrooms, pineapple, avocado, red wine caramelized onion, chimichurri potatoes.</span></span>
+      <span class="p">₡9,500</span></div>
+    <div class="plato"><span class="txt"><span class="n">Stuffed avocado<span class="veg">VEG</span></span><span class="d">Mushrooms and onions, served with potatoes and bread.</span></span><span class="p">₡11,000</span></div>
+    <div class="plato"><span class="txt"><span class="n">Quesadilla</span>
+      <span class="d">Cheese, avocado, sour cream, pico de gallo. Your choice of beef, chicken or vegetables (vegetarian).</span></span><span class="p">₡9,500</span></div>
   </div>
 </section>
 
@@ -404,26 +403,36 @@
 <section class="cat" id="pasta">
   <div class="env">
     <div class="cabecera-cat"><h2>Pasta</h2></div>
-    <div class="plato"><span class="txt"><span class="n">Shrimp tagliatelle</span><span class="d">Aurora sauce.</span></span><span class="p">₡10,990</span></div>
-    <div class="plato"><span class="txt"><span class="n">Creamy tagliatelle<span class="veg">VEG</span></span><span class="d">Creamy spinach, mushroom and basil sauce.</span></span><span class="p">₡8,990</span></div>
+    <div class="plato"><span class="txt"><span class="n">Shrimp tagliatelle</span><span class="d">Aurora sauce.</span></span><span class="p">₡12,000</span></div>
+    <div class="plato"><span class="txt"><span class="n">Spaghetti Bolognese</span></span><span class="p">₡12,000</span></div>
+    <div class="plato"><span class="txt"><span class="n">Creamy tagliatelle<span class="veg">VEG</span></span><span class="d">Creamy spinach, mushroom and basil sauce.</span></span><span class="p">₡10,000</span></div>
   </div>
 </section>
 
-<!-- SNACKS -->
-<section class="cat" id="snacks">
+<!-- PIZZA -->
+<section class="cat" id="pizza">
   <div class="env">
-    <div class="cabecera-cat"><h2>Snacks</h2></div>
-    <div class="plato"><span class="txt"><span class="n">Farm-to-table Don Luis beef burger<span class="g">250 g</span></span>
-      <span class="d">Bacon, ham, chimichurri fries. Choose your sauce: cheddar or blue cheese.</span></span>
-      <span class="p">₡12,990</span></div>
-    <div class="plato"><span class="txt"><span class="n">Vegetarian burger<span class="veg">VEG</span></span>
-      <span class="d">Mushrooms, pineapple, avocado, red-wine caramelised onion, chimichurri fries.</span></span>
-      <span class="p">₡12,990</span></div>
-    <div class="plato"><span class="txt"><span class="n">Filled avocado<span class="veg">VEG</span></span><span class="d">Mushrooms and onion, served with potatoes and bread.</span></span><span class="p">₡10,990</span></div>
-    <div class="plato"><span class="txt"><span class="n">Quesadilla<span class="g">250 g</span></span>
-      <span class="d">Cheese, avocado, sour cream, pico de gallo. Choice of beef, chicken or vegetables.</span></span><span class="p">₡8,990</span></div>
-    <div class="plato"><span class="txt"><span class="n">Beef or chicken wrap</span>
-      <span class="d">Served with avocado, fresh leaves, cheese, sour cream and pico de gallo.</span></span><span class="p">₡8,990</span></div>
+    <div class="cabecera-cat"><h2>Pizza</h2></div>
+    <p class="nota-cat">Upsize any pizza for only ₡1,000 more.</p>
+
+    <h3 class="subcat">Specials</h3>
+    <div class="plato"><span class="txt"><span class="n">Dry Aged</span>
+      <span class="d">Pieces of Tomahawk, Sirloin and T-Bone with chimichurri sauce.</span></span><span class="p">₡15,000</span></div>
+    <div class="plato"><span class="txt"><span class="n">Blue cheese<span class="veg">VEG</span></span><span class="d">Olives, fresh mushrooms, spinach, basil.</span></span><span class="p">₡13,000</span></div>
+
+    <h3 class="subcat">House favorites</h3>
+    <div class="plato"><span class="txt"><span class="n">Don Luis</span>
+      <span class="d">Pork chorizo, bacon, olives, fresh mushrooms.</span></span><span class="p">₡11,000</span></div>
+    <div class="plato"><span class="txt"><span class="n">Supreme</span><span class="d">Ham, mushrooms, onion, sweet pepper, ground beef.</span></span><span class="p">₡11,000</span></div>
+    <div class="plato"><span class="txt"><span class="n">Chicken</span><span class="d">Mixed olives, capers, basil, onion, sweet pepper.</span></span><span class="p">₡11,000</span></div>
+    <div class="plato"><span class="txt"><span class="n">Monteverde</span>
+      <span class="d">Bacon, salami, ham, pepperoni.</span></span><span class="p">₡11,000</span></div>
+
+    <h3 class="subcat">Classics</h3>
+    <div class="plato"><span class="txt"><span class="n">Margarita<span class="veg">VEG</span></span><span class="d">Basil, spinach, fresh tomatoes.</span></span><span class="p">₡10,000</span></div>
+    <div class="plato"><span class="txt"><span class="n">Pepperoni</span>
+      <span class="d">Cheese and pepperoni.</span></span><span class="p">₡10,000</span></div>
+    <div class="plato"><span class="txt"><span class="n">Ham and cheese</span></span><span class="p">₡10,000</span></div>
   </div>
 </section>
 
@@ -432,69 +441,162 @@
   <div class="env">
     <div class="cabecera-cat"><h2>Sandwiches</h2></div>
     <div class="plato"><span class="txt"><span class="n">B.L.T.</span>
-      <span class="d">Avocado, bacon and fries.</span></span><span class="p">₡8,990</span></div>
+      <span class="d">Avocado, bacon and French fries.</span></span><span class="p">₡9,500</span></div>
     <div class="plato"><span class="txt"><span class="n">Caprese<span class="veg">VEG</span></span>
-      <span class="d">Fresh mozzarella cheese, tomato, basil, French fries.</span></span><span class="p">₡8,990</span></div>
-    <div class="plato"><span class="txt"><span class="n">Ham and cheese</span></span><span class="p">₡7,990</span></div>
+      <span class="d">Fresh mozzarella, tomato, basil, French fries.</span></span><span class="p">₡9,500</span></div>
   </div>
 </section>
 
-<!-- COCTELES -->
+<!-- HAPPY HOUR -->
+<section class="cat happy" id="happy-hour">
+  <div class="env">
+    <div class="cabecera-cat"><h2>Happy Hour</h2></div>
+    <p class="hh-oferta"><strong>2 for 1 on classic cocktails · ₡6,000</strong>
+      Two of the same cocktail, served together, for the price of one. Every day from 4:00 to 6:00 p.m.</p>
+    <p class="hh-lista">Margarita · Mojito · Gin and Tonic · Caipirinha · Cuba Libre · Guaro sour · Sour</p>
+    <p class="nota-cat">Beer, coffee and bottled water are not included.</p>
+  </div>
+</section>
+
+<!-- COCKTAILS -->
 <section class="cat" id="cocteles">
   <div class="env">
-    <div class="cabecera-cat"><h2>Signature cocktails</h2></div>
+    <div class="cabecera-cat"><h2>Cocktails</h2></div>
+    <h3 class="subcat">Artisanal cocktails · ₡7,000</h3>
     <div class="plato"><span class="txt"><span class="n">Chocolate &amp; Orange Mezcal Martini</span>
-      <span class="d">Hot chilli mezcal, bitter chocolate, dry vermouth, orange bitters.</span></span><span class="p">₡6,990</span></div>
+      <span class="d">Hot chilli mezcal, bitter chocolate, dry vermouth, orange bitters.</span></span><span class="p">₡7,000</span></div>
     <div class="plato"><span class="txt"><span class="n">Strawberry &amp; Mint Spritz</span>
-      <span class="d">Gin, strawberry, mint, lemon, raspberry tonic.</span></span><span class="p">₡6,990</span></div>
+      <span class="d">Gin, strawberry, mint, lemon, raspberry tonic.</span></span><span class="p">₡7,000</span></div>
     <div class="plato"><span class="txt"><span class="n">Costarican Mule</span>
-      <span class="d">Guaro Cacique, homemade ginger beer, fresh mint.</span></span><span class="p">₡6,990</span></div>
+      <span class="d">Guaro Cacique, homemade ginger beer, fresh mint.</span></span><span class="p">₡7,000</span></div>
     <div class="plato"><span class="txt"><span class="n">Wild Tonic</span>
-      <span class="d">Gin, fresh herbs, lemon juice, soda.</span></span><span class="p">₡6,990</span></div>
+      <span class="d">Gin, wild herbs, lemon juice, soda water.</span></span><span class="p">₡7,000</span></div>
     <div class="plato"><span class="txt"><span class="n">Tamarind Chilli Sour</span>
-      <span class="d">Tequila, lemon juice, spicy tamarind.</span></span><span class="p">₡6,990</span></div>
+      <span class="d">Tequila, lime juice, spicy tamarind.</span></span><span class="p">₡7,000</span></div>
     <div class="plato"><span class="txt"><span class="n">Coffee Boulevardier</span>
-      <span class="d">Bourbon, Café Rica, Campari, gin, bourbon-infused mango.</span></span><span class="p">₡6,990</span></div>
-    <div class="plato"><span class="txt"><span class="n">Cócteles clásicos</span>
-      <span class="d">Martini, Negroni, Margarita, Mojito, Piña colada, Guaro sour, Gin and tonic, Daiquiri, Caipirinha.</span>
-      <span class="extra">2-for-1 during Happy Hour, every day from 4:00 to 6:00 p.m.</span></span><span class="p">₡5,990</span></div>
+      <span class="d">Bourbon, Costa Rican coffee liqueur, gin, Campari, bourbon-infused mango.</span></span><span class="p">₡7,000</span></div>
+
+    <h3 class="subcat">Classic cocktails</h3>
+    <div class="plato"><span class="txt"><span class="n">Classic cocktails</span>
+      <span class="d">Margarita, Mojito, Gin and Tonic, Caipirinha, Cuba Libre, Guaro sour, Sour.</span>
+      <span class="extra">2 for 1 during Happy Hour, every day from 4:00 to 6:00 p.m.</span></span><span class="p">₡6,000</span></div>
   </div>
 </section>
 
-<!-- CERVEZAS -->
+<!-- BEER -->
 <section class="cat" id="cervezas">
   <div class="env">
     <div class="cabecera-cat"><h2>Beer</h2></div>
-    <p class="nota-cat">Craft beer from Monteverde Brewing Company, made here in the area.</p>
+    <h3 class="subcat">Craft · Monteverde Brewing</h3>
+    <p class="nota-cat">Brewed right here in the area.</p>
     <div class="plato"><span class="txt"><span class="n">Sirena Dorada</span>
-      <span class="d">Golden Ale · 4.7%</span></span><span class="p">₡4,990</span></div>
+      <span class="d">Golden Ale · 4.7%</span></span><span class="p">₡5,000</span></div>
     <div class="plato"><span class="txt"><span class="n">Mi Tata</span>
-      <span class="d">Indian Pale Ale · 6.0%</span></span><span class="p">₡4,990</span></div>
+      <span class="d">Indian Pale Ale · 6.0%</span></span><span class="p">₡5,000</span></div>
     <div class="plato"><span class="txt"><span class="n">El Rayado</span>
-      <span class="d">American Pale Ale · 6.3%</span></span><span class="p">₡4,990</span></div>
-    <div class="plato"><span class="txt"><span class="n">Bavaria</span></span><span class="p">₡3,490</span></div>
-    <div class="plato"><span class="txt"><span class="n">Imperial</span></span><span class="p">₡2,590</span></div>
-    <div class="plato"><span class="txt"><span class="n">Pilsen</span></span><span class="p">₡2,590</span></div>
+      <span class="d">American Pale Ale · 6.3%</span></span><span class="p">₡5,000</span></div>
+    <h3 class="subcat">National</h3>
+    <div class="plato"><span class="txt"><span class="n">Bavaria Gold</span></span><span class="p">₡3,500</span></div>
+    <div class="plato"><span class="txt"><span class="n">Imperial · Imperial Silver · Imperial Light · Pilsen</span></span><span class="p">₡2,600</span></div>
+    <div class="plato"><span class="txt"><span class="n">Michelado</span><span class="d">For any beer.</span></span><span class="p">+₡300</span></div>
   </div>
 </section>
 
-<!-- BEBIDAS -->
+<!-- COFFEE -->
+<section class="cat" id="cafe">
+  <div class="env">
+    <div class="cabecera-cat"><h2>Coffee</h2></div>
+    <div class="plato"><span class="txt"><span class="n">Amaretto latte</span></span><span class="p">₡3,500</span></div>
+    <div class="plato"><span class="txt"><span class="n">Baileys latte</span></span><span class="p">₡3,000</span></div>
+    <div class="plato"><span class="txt"><span class="n">Espresso carajillo</span></span><span class="p">₡3,500</span></div>
+    <div class="plato"><span class="txt"><span class="n">Mocha</span><span class="extra">With liqueur ₡3,500</span></span><span class="p">₡3,000</span></div>
+    <div class="plato"><span class="txt"><span class="n">Cappuccino</span><span class="extra">With liqueur ₡3,500</span></span><span class="p">₡2,300</span></div>
+    <div class="plato"><span class="txt"><span class="n">Latte</span></span><span class="p">₡2,300</span></div>
+    <div class="plato"><span class="txt"><span class="n">Coffee with milk</span></span><span class="p">₡1,700</span></div>
+    <div class="plato"><span class="txt"><span class="n">Black coffee</span></span><span class="p">₡1,500</span></div>
+    <div class="plato"><span class="txt"><span class="n">Espresso</span></span><span class="p">₡1,500</span></div>
+    <div class="plato"><span class="txt"><span class="n">Tea</span></span><span class="p">₡1,500</span></div>
+    <div class="plato"><span class="txt"><span class="n">Hot chocolate</span><span class="d">Creamy, organically grown Costa Rican cacao.</span></span><span class="p">₡3,500</span></div>
+  </div>
+</section>
+
+<!-- DRINKS -->
 <section class="cat" id="bebidas">
   <div class="env">
     <div class="cabecera-cat"><h2>Drinks</h2></div>
 
-    <div class="plato"><span class="txt"><span class="n">Fresh fruit drinks</span>
-      <span class="d">Passion fruit, watermelon, mango, strawberry, pineapple, orange, lemonade, mint lemonade, iced tea.</span></span>
-      <span class="p">₡2,490</span></div>
-    <div class="plato"><span class="txt"><span class="n">Soft drinks</span></span><span class="p">₡2,490</span></div>
-    <div class="plato"><span class="txt"><span class="n">Bottled water, large</span></span><span class="p">₡2,990</span></div>
-    <div class="plato"><span class="txt"><span class="n">Bottled water, medium</span></span><span class="p">₡2,490</span></div>
-    <div class="plato"><span class="txt"><span class="n">Bottled water, small</span></span><span class="p">₡1,990</span></div>
-    <div class="plato"><span class="txt"><span class="n">Sparkling water, medium</span></span><span class="p">₡3,490</span></div>
-    <div class="plato"><span class="txt"><span class="n">Sparkling water, small</span></span><span class="p">₡1,990</span></div>
+    <div class="plato"><span class="txt"><span class="n">Fresh fruit juices</span>
+      <span class="d">Passion fruit, watermelon, mango, strawberry, pineapple, orange juice, lemonade, lemonade with mint, iced tea.</span></span>
+      <span class="p">₡2,600</span></div>
+    <div class="plato"><span class="txt"><span class="n">Soft drinks</span></span><span class="p">₡2,600</span></div>
+    <div class="plato"><span class="txt"><span class="n">Bottled water, large</span></span><span class="p">₡3,000</span></div>
+    <div class="plato"><span class="txt"><span class="n">Bottled water, medium</span></span><span class="p">₡2,500</span></div>
+    <div class="plato"><span class="txt"><span class="n">Bottled water, small</span></span><span class="p">₡2,000</span></div>
+    <div class="plato"><span class="txt"><span class="n">Sparkling water, medium</span></span><span class="p">₡3,500</span></div>
+    <div class="plato"><span class="txt"><span class="n">Sparkling water, small</span></span><span class="p">₡2,000</span></div>
+  </div>
+</section>
+
+<!-- OUR BAR -->
+<section class="cat" id="barra">
+  <div class="env">
+    <div class="cabecera-cat"><h2>Our bar</h2></div>
+    <div class="barra-cols">
+      <div>
+        <h3 class="subcat">Aperitifs and bitters</h3>
+        <div class="plato"><span class="txt"><span class="n">Fernet-Branca</span></span><span class="p">₡4,000</span></div>
+        <div class="plato"><span class="txt"><span class="n">Amaro Averna</span></span><span class="p">₡3,500</span></div>
+        <div class="plato"><span class="txt"><span class="n">Campari</span></span><span class="p">₡3,500</span></div>
+        <div class="plato"><span class="txt"><span class="n">Aperol</span></span><span class="p">₡3,500</span></div>
+
+        <h3 class="subcat">Vodka</h3>
+        <div class="plato"><span class="txt"><span class="n">Grey Goose</span></span><span class="p">₡5,500</span></div>
+        <div class="plato"><span class="txt"><span class="n">Tito's</span></span><span class="p">₡4,500</span></div>
+        <div class="plato"><span class="txt"><span class="n">Absolut</span></span><span class="p">₡4,000</span></div>
+
+        <h3 class="subcat">Whisky and whiskey</h3>
+        <div class="plato"><span class="txt"><span class="n">Glenfiddich 18 years</span></span><span class="p">₡13,000</span></div>
+        <div class="plato"><span class="txt"><span class="n">The Macallan 12</span></span><span class="p">₡12,400</span></div>
+        <div class="plato"><span class="txt"><span class="n">Chivas Regal 18 years</span></span><span class="p">₡10,500</span></div>
+        <div class="plato"><span class="txt"><span class="n">Glenfiddich 15 years</span></span><span class="p">₡9,000</span></div>
+        <div class="plato"><span class="txt"><span class="n">Glenfiddich 12 years</span></span><span class="p">₡7,500</span></div>
+        <div class="plato"><span class="txt"><span class="n">Chivas Regal 12 years</span></span><span class="p">₡6,000</span></div>
+        <div class="plato"><span class="txt"><span class="n">Old Parr 12 years</span></span><span class="p">₡4,700</span></div>
+        <div class="plato"><span class="txt"><span class="n">Johnnie Walker Black</span></span><span class="p">₡4,700</span></div>
+        <div class="plato"><span class="txt"><span class="n">Crown Royal</span></span><span class="p">₡4,500</span></div>
+        <div class="plato"><span class="txt"><span class="n">Jameson</span></span><span class="p">₡4,500</span></div>
+        <div class="plato"><span class="txt"><span class="n">Jim Beam</span></span><span class="p">₡4,500</span></div>
+        <div class="plato"><span class="txt"><span class="n">Jack Daniel's</span></span><span class="p">₡4,500</span></div>
+        <div class="plato"><span class="txt"><span class="n">Fireball</span></span><span class="p">₡4,500</span></div>
+      </div>
+      <div>
+        <h3 class="subcat">Gin</h3>
+        <div class="plato"><span class="txt"><span class="n">The Botanist</span></span><span class="p">₡6,500</span></div>
+        <div class="plato"><span class="txt"><span class="n">Hendrick's</span></span><span class="p">₡6,000</span></div>
+        <div class="plato"><span class="txt"><span class="n">Bombay</span></span><span class="p">₡4,000</span></div>
+        <div class="plato"><span class="txt"><span class="n">Tanqueray</span></span><span class="p">₡3,500</span></div>
+
+        <h3 class="subcat">Rum</h3>
+        <div class="plato"><span class="txt"><span class="n">Centenario 30 years</span></span><span class="p">₡12,400</span></div>
+        <div class="plato"><span class="txt"><span class="n">Centenario 25 years</span></span><span class="p">₡9,500</span></div>
+        <div class="plato"><span class="txt"><span class="n">Centenario 20 years</span></span><span class="p">₡7,000</span></div>
+        <div class="plato"><span class="txt"><span class="n">Zacapa 23</span></span><span class="p">₡6,500</span></div>
+        <div class="plato"><span class="txt"><span class="n">Centenario 12 years</span></span><span class="p">₡5,500</span></div>
+        <div class="plato"><span class="txt"><span class="n">Botran 18</span></span><span class="p">₡5,100</span></div>
+
+        <h3 class="subcat">Tequila and mezcal</h3>
+        <div class="plato"><span class="txt"><span class="n">Casa Noble Reposado</span></span><span class="p">₡11,900</span></div>
+        <div class="plato"><span class="txt"><span class="n">Herradura Reposado</span></span><span class="p">₡11,000</span></div>
+        <div class="plato"><span class="txt"><span class="n">Don Julio Reposado</span></span><span class="p">₡8,900</span></div>
+        <div class="plato"><span class="txt"><span class="n">Mezcal Montelobos</span></span><span class="p">₡8,700</span></div>
+        <div class="plato"><span class="txt"><span class="n">Mezcal Curro</span></span><span class="p">₡8,700</span></div>
+        <div class="plato"><span class="txt"><span class="n">Don Julio Blanco</span></span><span class="p">₡7,500</span></div>
+        <div class="plato"><span class="txt"><span class="n">Milagro Plata</span></span><span class="p">₡5,000</span></div>
+        <div class="plato"><span class="txt"><span class="n">José Cuervo Reposado</span></span><span class="p">₡4,500</span></div>
+      </div>
+    </div>
 
     <p class="impuestos">All prices include taxes.</p>
-
   </div>
 </section>
 
@@ -548,31 +650,36 @@
 {
   "@context":"https://schema.org",
   "@type":"Menu",
-  "name":"Restaurante Don Luis Monteverde 2026 menu",
+  "name":"Restaurante Don Luis Monteverde 2027 menu",
   "inLanguage":"en",
   "hasMenuSection":[
     {"@type":"MenuSection","name":"Dry Aged",
      "description":"Beef from our own farm, dry-aged 21 to 60 days",
      "hasMenuItem":[
+      {"@type":"MenuItem","name":"T-Bone 600 g","offers":{"@type":"Offer","price":"28600","priceCurrency":"CRC"}},
       {"@type":"MenuItem","name":"Tomahawk 600 g","offers":{"@type":"Offer","price":"28600","priceCurrency":"CRC"}},
-      {"@type":"MenuItem","name":"T-Bone Steak 600 g","offers":{"@type":"Offer","price":"28600","priceCurrency":"CRC"}},
-      {"@type":"MenuItem","name":"Sirloin 500 g","offers":{"@type":"Offer","price":"24200","priceCurrency":"CRC"}}]},
+      {"@type":"MenuItem","name":"Sirloin 500 g","offers":{"@type":"Offer","price":"28600","priceCurrency":"CRC"}}]},
+    {"@type":"MenuSection","name":"Delicatessen","hasMenuItem":[
+      {"@type":"MenuItem","name":"Crispy pork rind vigorón","offers":{"@type":"Offer","price":"7500","priceCurrency":"CRC"}},
+      {"@type":"MenuItem","name":"Provoleta","suitableForDiet":"https://schema.org/VegetarianDiet","offers":{"@type":"Offer","price":"9500","priceCurrency":"CRC"}},
+      {"@type":"MenuItem","name":"Beef carpaccio","offers":{"@type":"Offer","price":"9500","priceCurrency":"CRC"}}]},
     {"@type":"MenuSection","name":"Beef","hasMenuItem":[
-      {"@type":"MenuItem","name":"Hat trick steak 600 g","offers":{"@type":"Offer","price":"24990","priceCurrency":"CRC"}},
-      {"@type":"MenuItem","name":"T-Bone Steak 650 g","offers":{"@type":"Offer","price":"19990","priceCurrency":"CRC"}},
-      {"@type":"MenuItem","name":"Outside skirt 350 g","offers":{"@type":"Offer","price":"17990","priceCurrency":"CRC"}},
-      {"@type":"MenuItem","name":"Ribeye 400 g","offers":{"@type":"Offer","price":"15990","priceCurrency":"CRC"}},
-      {"@type":"MenuItem","name":"Tenderloin 250 g","offers":{"@type":"Offer","price":"15490","priceCurrency":"CRC"}}]},
-    {"@type":"MenuSection","name":"Grilled to share","hasMenuItem":[
-      {"@type":"MenuItem","name":"Sea party (serves 2)","offers":{"@type":"Offer","price":"43990","priceCurrency":"CRC"}},
-      {"@type":"MenuItem","name":"Don Luis mixed grill (serves 2)","offers":{"@type":"Offer","price":"38990","priceCurrency":"CRC"}}]},
+      {"@type":"MenuItem","name":"Sirloin tip","offers":{"@type":"Offer","price":"17000","priceCurrency":"CRC"}},
+      {"@type":"MenuItem","name":"Picanha","offers":{"@type":"Offer","price":"17000","priceCurrency":"CRC"}},
+      {"@type":"MenuItem","name":"Ribeye","offers":{"@type":"Offer","price":"17000","priceCurrency":"CRC"}},
+      {"@type":"MenuItem","name":"Tenderloin with red wine reduction","offers":{"@type":"Offer","price":"16500","priceCurrency":"CRC"}}]},
+    {"@type":"MenuSection","name":"Grills to share","hasMenuItem":[
+      {"@type":"MenuItem","name":"Parrillada Don Luis (serves 2)","offers":{"@type":"Offer","price":"39000","priceCurrency":"CRC"}},
+      {"@type":"MenuItem","name":"Vegetarian grill (serves 1)","suitableForDiet":"https://schema.org/VegetarianDiet","offers":{"@type":"Offer","price":"11000","priceCurrency":"CRC"}}]},
     {"@type":"MenuSection","name":"Seafood","hasMenuItem":[
-      {"@type":"MenuItem","name":"Grilled lobster 500 g","offers":{"@type":"Offer","price":"18990","priceCurrency":"CRC"}},
-      {"@type":"MenuItem","name":"Jumbo shrimp","offers":{"@type":"Offer","price":"14990","priceCurrency":"CRC"}}]},
+      {"@type":"MenuItem","name":"Grilled lobster 500 g","offers":{"@type":"Offer","price":"21000","priceCurrency":"CRC"}},
+      {"@type":"MenuItem","name":"Jumbo shrimp","offers":{"@type":"Offer","price":"16000","priceCurrency":"CRC"}}]},
     {"@type":"MenuSection","name":"Pizza","hasMenuItem":[
-      {"@type":"MenuItem","name":"Dry Aged pizza","offers":{"@type":"Offer","price":"14990","priceCurrency":"CRC"}},
-      {"@type":"MenuItem","name":"Don Luis pizza","offers":{"@type":"Offer","price":"10990","priceCurrency":"CRC"}},
-      {"@type":"MenuItem","name":"Margherita pizza","suitableForDiet":"https://schema.org/VegetarianDiet","offers":{"@type":"Offer","price":"9990","priceCurrency":"CRC"}}]}
+      {"@type":"MenuItem","name":"Dry Aged pizza","offers":{"@type":"Offer","price":"15000","priceCurrency":"CRC"}},
+      {"@type":"MenuItem","name":"Don Luis pizza","offers":{"@type":"Offer","price":"11000","priceCurrency":"CRC"}},
+      {"@type":"MenuItem","name":"Margherita pizza","suitableForDiet":"https://schema.org/VegetarianDiet","offers":{"@type":"Offer","price":"10000","priceCurrency":"CRC"}}]},
+    {"@type":"MenuSection","name":"Happy Hour","description":"2 for 1 on classic cocktails, every day from 4:00 to 6:00 p.m.","hasMenuItem":[
+      {"@type":"MenuItem","name":"Classic cocktails (2 for 1 at Happy Hour)","offers":{"@type":"Offer","price":"6000","priceCurrency":"CRC"}}]}
   ]
 }
 </script>
